@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تست شخصیت کارتونی</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+  <h1>🎭 تست شخصیت کارتونی</h1>
+  <p>به ۲۰ سوال صمیمی جواب بده تا ببینی بیشتر شبیه کدوم شخصیت کارتونی هستی</p>
+
+  <button id="startBtn" type="button">شروع تست</button>
+
+  <div id="quiz" class="hidden">
+    <h2 id="question">...</h2>
+
+    <div id="answers">
+      <button class="btn" type="button"></button>
+      <button class="btn" type="button"></button>
+      <button class="btn" type="button"></button>
+      <button class="btn" type="button"></button>
+      <button class="btn" type="button"></button>
+      <button class="btn" type="button"></button>
+    </div>
+  </div>
+
+  <div id="result" class="hidden">
+    <h2>🎯 نتیجه تست</h2>
+    <div id="mainChar"></div>
+    <div id="percent"></div>
+    <div id="characterDesc"></div>
+    <button id="restartBtn" type="button">تست دوباره</button>
+  </div>
+
+  <footer>
+    <p>Made by Yasin</p>
+  </footer>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
